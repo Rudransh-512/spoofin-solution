@@ -1,0 +1,9 @@
+opencv-python
+torch
+torchvision
+transformers
+pillow
+numpy
+fastapi
+uvicorn[standard]
+python-multipart

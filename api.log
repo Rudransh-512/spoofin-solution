@@ -1,0 +1,17 @@
+nohup: ignoring input
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+INFO:     Started server process [127671]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+Loading DINOv2 liveness detection model: nguyenkhoa/dinov2_Liveness_detection_v2.2.2
+Using device: cpu
+Model labels: {0: 'live', 1: 'spoof'}
+✓ DINOv2 liveness model loaded successfully
+✓ Using CPU for inference
+INFO:     127.0.0.1:54706 - "GET / HTTP/1.1" 200 OK
+INFO:     172.31.15.184:63860 - "GET / HTTP/1.1" 200 OK
+INFO:     172.31.15.184:63867 - "POST /liveness-detection/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36290 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38400 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35562 - "GET /health HTTP/1.1" 200 OK
